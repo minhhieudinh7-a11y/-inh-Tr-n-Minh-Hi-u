@@ -1,0 +1,5 @@
+{
+  "name": "ChatBot Forensic Advisor (Vietnamese)",
+  "description": "A React web application that acts as a 'Forensic Advisor' chatbot in Vietnamese. It helps users understand basic forensic investigation steps for various cyber attacks by providing guidance on log filtering, IP analysis, connection patterns, and quick actions, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
